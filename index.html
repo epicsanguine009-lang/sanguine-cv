@@ -16,6 +16,7 @@
   header{position:relative;overflow:hidden}
   header>*{position:relative;z-index:1}
   main,footer{position:relative;z-index:1}
+  body::before{content:"";position:fixed;inset:0;background:url("logo-tile.png") center top/200px auto repeat;opacity:.07;pointer-events:none;z-index:2}
   .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
   header{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 70%);color:#fff;text-align:center;padding:56px 20px 88px}
   .brand{letter-spacing:.42em;text-transform:uppercase;font-size:13px;color:var(--gold2)}
@@ -45,7 +46,6 @@
 <body>
 <header>
   <h1>Review Form</h1>
-  <img class="logo" src="logo.png?v=3" alt="Elite Management logo" width="648" height="720">
   <p class="intro sans">Please complete this brief so the request can be reviewed. Keep answers concise and do not include confidential, sensitive, or private information.</p>
 </header>
 
